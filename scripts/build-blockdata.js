@@ -85,7 +85,7 @@ async function main() {
       blocks,
       // Kept flat: entity/item ids are only ever membership-tested (B1's
       // findSubstitute resolver generalizes to items the same way - see
-      // AGENTS.md / PLAN.md).
+      // the project development notes).
       entities: rawEntities.map(e => e.name).sort(),
       items: rawItems.map(i => i.name).sort(),
     };
